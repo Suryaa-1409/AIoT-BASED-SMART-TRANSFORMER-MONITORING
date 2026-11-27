@@ -1,0 +1,448 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SMART TECHNOLOGIES | Smart Transformer Monitoring</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f8fc;
+    color: #172b45;
+    line-height: 1.6;
+}
+
+header {
+    background: #07172d;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #35d5e8;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #35d5e8;
+}
+
+.hero {
+    min-height: 580px;
+    padding: 100px 8%;
+    background: linear-gradient(120deg, #07172d, #10558a);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #d6e8f5;
+}
+
+.hero img {
+    width: 40%;
+    max-width: 420px;
+    border-radius: 18px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 25px;
+    background: #35d5e8;
+    color: #07172d;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 7px;
+}
+
+.btn:hover {
+    background: white;
+}
+
+section {
+    padding: 75px 8%;
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.heading h2 {
+    font-size: 34px;
+    color: #07172d;
+}
+
+.heading p {
+    color: #617286;
+    margin-top: 10px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 28px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+    border-top: 4px solid #0878d1;
+}
+
+.card h3 {
+    color: #0878d1;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #617286;
+}
+
+.features {
+    background: #eaf5fc;
+}
+
+.feature-list {
+    max-width: 850px;
+    margin: auto;
+}
+
+.feature-list li {
+    background: white;
+    padding: 15px 20px;
+    margin: 12px 0;
+    list-style: none;
+    border-radius: 8px;
+    border-left: 4px solid #0878d1;
+}
+
+.workflow {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.step {
+    text-align: center;
+    background: white;
+    padding: 25px 15px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px #00000010;
+}
+
+.step h3 {
+    color: #0878d1;
+    margin: 12px 0;
+}
+
+.number {
+    background: #0878d1;
+    color: white;
+    width: 45px;
+    height: 45px;
+    display: grid;
+    place-items: center;
+    margin: auto;
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+.benefits {
+    background: #eaf5fc;
+}
+
+.contact {
+    background: #07172d;
+    color: white;
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.contact p {
+    color: #d6e8f5;
+}
+
+footer {
+    background: #041020;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media(max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 13px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 65px 6%;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .hero img {
+        width: 85%;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .workflow {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media(max-width: 450px) {
+    .workflow {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">SMART <span>TECHNOLOGIES</span></div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#problem">Problem</a>
+        <a href="#solution">Solution</a>
+        <a href="#features">Features</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h4>AI + IoT POWERED INNOVATION</h4>
+
+        <h1>Smarter Transformer Monitoring. Fewer Failures.</h1>
+
+        <p>
+            An AIoT-Based Smart Transformer Health Monitoring
+            and Predictive Maintenance System designed to
+            identify abnormal conditions early and improve
+            electricity reliability.
+        </p>
+
+        <a href="#contact" class="btn">Request a Demo</a>
+    </div>
+
+    <img
+      src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=900"
+      alt="Electrical power transmission infrastructure">
+</section>
+
+<!-- PROBLEM -->
+<section id="problem">
+    <div class="heading">
+        <h2>The Problem We Solve</h2>
+        <p>Unexpected transformer failures create serious challenges.</p>
+    </div>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Transformer Overheating</h3>
+            <p>Excessive temperature can damage transformer components and affect performance.</p>
+        </div>
+
+        <div class="card">
+            <h3>Unexpected Failures</h3>
+            <p>Undetected abnormalities can lead to sudden breakdowns and equipment damage.</p>
+        </div>
+
+        <div class="card">
+            <h3>Power Interruptions</h3>
+            <p>Transformer failures can interrupt electricity supply and increase repair expenses.</p>
+        </div>
+    </div>
+</section>
+
+<!-- SOLUTION -->
+<section class="features" id="solution">
+    <div class="heading">
+        <h2>Our Smart Solution</h2>
+        <p>Combining Artificial Intelligence and Internet of Things.</p>
+    </div>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Real-Time Monitoring</h3>
+            <p>Collect transformer operating data using multiple IoT sensors.</p>
+        </div>
+
+        <div class="card">
+            <h3>AI-Based Analysis</h3>
+            <p>Analyse sensor readings and identify abnormal operating patterns.</p>
+        </div>
+
+        <div class="card">
+            <h3>Predictive Maintenance</h3>
+            <p>Support early fault identification and better maintenance planning.</p>
+        </div>
+    </div>
+</section>
+
+<!-- FEATURES -->
+<section id="features">
+    <div class="heading">
+        <h2>Key Features</h2>
+        <p>Important parameters monitored by our system.</p>
+    </div>
+
+    <ul class="feature-list">
+        <li>🌡️ Temperature Monitoring using DS18B20 Sensor</li>
+        <li>⚡ Voltage Monitoring using ZMPT101B Sensor</li>
+        <li>🔌 Current Monitoring using ACS712 Sensor</li>
+        <li>📳 Vibration Monitoring using MPU6050 Sensor</li>
+        <li>🛢️ Oil-Level Monitoring using Float Sensor</li>
+        <li>📊 Transformer Health Score and Digital Dashboard</li>
+        <li>🚨 Abnormal Condition Alerts and Status Indicators</li>
+        <li>📡 ESP32-Based Wi-Fi Data Transmission</li>
+    </ul>
+</section>
+
+<!-- WORKFLOW -->
+<section class="benefits">
+    <div class="heading">
+        <h2>How It Works</h2>
+        <p>Four simple steps to smarter transformer monitoring.</p>
+    </div>
+
+    <div class="workflow">
+        <div class="step">
+            <div class="number">1</div>
+            <h3>Data Collection</h3>
+            <p>Sensors collect transformer operating parameters.</p>
+        </div>
+
+        <div class="step">
+            <div class="number">2</div>
+            <h3>Data Transfer</h3>
+            <p>ESP32 sends collected readings through Wi-Fi.</p>
+        </div>
+
+        <div class="step">
+            <div class="number">3</div>
+            <h3>Data Analysis</h3>
+            <p>Software analyses readings and identifies abnormalities.</p>
+        </div>
+
+        <div class="step">
+            <div class="number">4</div>
+            <h3>Maintenance Alerts</h3>
+            <p>Engineers review alerts and plan maintenance.</p>
+        </div>
+    </div>
+</section>
+
+<!-- BENEFITS -->
+<section>
+    <div class="heading">
+        <h2>Benefits of Our Solution</h2>
+        <p>Making electricity distribution smarter and more reliable.</p>
+    </div>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Early Fault Detection</h3>
+            <p>Identify abnormal conditions before they become serious problems.</p>
+        </div>
+
+        <div class="card">
+            <h3>Reduced Maintenance Costs</h3>
+            <p>Support planned maintenance and reduce emergency repair expenses.</p>
+        </div>
+
+        <div class="card">
+            <h3>Reliable Electricity</h3>
+            <p>Help reduce unexpected failures and power interruptions.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+    <h2>Let's Build a Smarter Future!</h2>
+
+    <p>
+        Interested in our AIoT Transformer Monitoring System?
+        Connect with SMART TECHNOLOGIES for collaboration,
+        feedback and prototype demonstrations.
+    </p>
+
+    <a href="mailto:YOUR_EMAIL@gmail.com" class="btn">
+        Contact Us
+    </a>
+</section>
+
+<footer>
+    <h3>SMART TECHNOLOGIES</h3>
+    <p>Smarter Monitoring. A Stronger Tomorrow.</p>
+    <p>© 2026 SMART TECHNOLOGIES. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
